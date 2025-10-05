@@ -1,2 +1,1 @@
-Welcome to the pyautoartist wiki!
-Dunno who *needs* this wiki. But pretend like it ain't here.
+This WIKI *(applause please)* is for uploading artwork made with the program. DON'T do it on this page though.
